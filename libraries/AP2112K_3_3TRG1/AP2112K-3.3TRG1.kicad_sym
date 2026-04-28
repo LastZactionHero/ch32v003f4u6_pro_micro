@@ -7,7 +7,7 @@
     (property "Value" "AP2112K-3.3TRG1" (id 1) (at -7.6489 -11.6507 0.0)
       (effects (font (size 1.27 1.27)) (justify bottom left))
     )
-    (property "Footprint" "AP2112K-3.3TRG1:SOT95P285X140-5N" (id 2) (at 0 0 0)
+    (property "Footprint" "AP2112K_3_3TRG1:SOT95P285X140-5N" (id 2) (at 0 0 0)
       (effects (font (size 1.27 1.27)) (justify bottom) hide)
     )
     (property "PARTREV" "2-2" (id 4) (at 0 0 0)
@@ -36,7 +36,7 @@
           (effects (font (size 1.016 1.016)))
         )
       )
-      (pin power_in line (at 12.7 5.08 180.0) (length 5.08)
+      (pin power_out line (at 12.7 5.08 180.0) (length 5.08)
         (name "VOUT"
           (effects (font (size 1.016 1.016)))
         )

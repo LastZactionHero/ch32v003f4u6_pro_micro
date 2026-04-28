@@ -35,7 +35,7 @@
 					)
 				)
 			)
-			(property "Footprint" "CONN12_DX07S_JAE"
+			(property "Footprint" "footprints_dx07s016:CONN12_DX07S_JAE"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -169,7 +169,7 @@
 						)
 					)
 				)
-				(pin power_in line
+				(pin power_out line
 					(at 0 -2.54 0)
 					(length 7.62)
 					(name "VBUS"
@@ -331,7 +331,7 @@
 						)
 					)
 				)
-				(pin power_in line
+				(pin passive line
 					(at 0 -25.4 0)
 					(length 7.62)
 					(name "VBUS"
@@ -349,7 +349,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin passive line
 					(at 0 -27.94 0)
 					(length 7.62)
 					(name "GND"
@@ -867,7 +867,7 @@
 						)
 					)
 				)
-				(pin power_in line
+				(pin power_out line
 					(at 0 -2.54 0)
 					(length 5.08)
 					(name "2"
@@ -1029,7 +1029,7 @@
 						)
 					)
 				)
-				(pin power_in line
+				(pin passive line
 					(at 0 -25.4 0)
 					(length 5.08)
 					(name "11"
@@ -1047,7 +1047,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin passive line
 					(at 0 -27.94 0)
 					(length 5.08)
 					(name "12"
@@ -1098,7 +1098,7 @@
 					)
 				)
 			)
-			(property "Footprint" "LED_LTST-C191KGKT_LTO"
+			(property "Footprint" "footprints_ltst_c191kgkt:LED_LTST-C191KGKT_LTO"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1394,7 +1394,7 @@
 						(type none)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 10.16 0 180)
 					(length 2.54)
 					(name ""
@@ -1412,7 +1412,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 0 0 0)
 					(length 2.54)
 					(name ""
@@ -1660,7 +1660,7 @@
 						(type none)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 0 10.16 270)
 					(length 2.54)
 					(name ""
@@ -1678,7 +1678,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 0 0 90)
 					(length 2.54)
 					(name ""
@@ -1729,7 +1729,7 @@
 					)
 				)
 			)
-			(property "Footprint" "LED_LTST-C191KRKT_LTO"
+			(property "Footprint" "footprints_ltst_c191krkt:LED_LTST-C191KRKT_LTO"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2025,7 +2025,7 @@
 						(type none)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 10.16 0 180)
 					(length 2.54)
 					(name ""
@@ -2043,7 +2043,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 0 0 0)
 					(length 2.54)
 					(name ""
@@ -2291,7 +2291,7 @@
 						(type none)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 0 10.16 270)
 					(length 2.54)
 					(name ""
@@ -2309,7 +2309,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 0 0 90)
 					(length 2.54)
 					(name ""
@@ -2359,7 +2359,7 @@
 					)
 				)
 			)
-			(property "Footprint" "R-668127_MIT"
+			(property "Footprint" "footprints_r_668127:R-668127_MIT"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2675,7 +2675,7 @@
 						(type none)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 0 0 0)
 					(length 7.62)
 					(name "1"
@@ -2693,7 +2693,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 25.4 0 180)
 					(length 7.62)
 					(name "2"
@@ -2711,7 +2711,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 0 -2.54 0)
 					(length 7.62)
 					(name "3"
@@ -2729,7 +2729,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 25.4 -2.54 180)
 					(length 7.62)
 					(name "4"
@@ -2781,7 +2781,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Footprint" "AP2112K-3.3TRG1:SOT95P285X140-5N"
+			(property "Footprint" "AP2112K_3_3TRG1:SOT95P285X140-5N"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2905,7 +2905,7 @@
 						)
 					)
 				)
-				(pin power_in line
+				(pin power_out line
 					(at 12.7 5.08 180)
 					(length 5.08)
 					(name "VOUT"
@@ -5226,13 +5226,13 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 116.84) (xy 138.43 111.76)
+			(xy 148.59 111.76) (xy 148.59 116.84)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "252a959d-062a-4ecf-a467-5395cfb990c8")
+		(uuid "28158c2b-b33e-4024-a1b5-6a0ef2b9cd65")
 	)
 	(wire
 		(pts
@@ -5306,16 +5306,6 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 111.76) (xy 148.59 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "63c01fb6-9c63-4141-8e0a-903936dad272")
-	)
-	(wire
-		(pts
 			(xy 158.75 91.44) (xy 172.72 91.44)
 		)
 		(stroke
@@ -5373,16 +5363,6 @@
 			(type default)
 		)
 		(uuid "7509ff37-8ebf-40ca-a921-a2eb7ff33d47")
-	)
-	(wire
-		(pts
-			(xy 148.59 116.84) (xy 138.43 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7bb4abd5-d0ef-4b19-9bc5-de7512c0f2f3")
 	)
 	(wire
 		(pts
@@ -6164,7 +6144,7 @@
 			(uuid "8ded6702-7d56-45a4-b5ca-75211a7afb7c")
 		)
 		(instances
-			(project "rp_pro_micro"
+			(project "ch32v003f4u6_pro_micro"
 				(path "/e855f530-df83-48fe-b2e1-d53a0d6dcc60"
 					(reference "#PWR012")
 					(unit 1)
@@ -6246,7 +6226,7 @@
 			(uuid "ed168dcc-6ab3-41d9-9b32-e870d06b5320")
 		)
 		(instances
-			(project "rp_pro_micro"
+			(project "ch32v003f4u6_pro_micro"
 				(path "/e855f530-df83-48fe-b2e1-d53a0d6dcc60"
 					(reference "C5")
 					(unit 1)
@@ -6324,7 +6304,7 @@
 			(uuid "b57364b5-5af5-4a51-8955-ef50f3e63a00")
 		)
 		(instances
-			(project "rp_pro_micro"
+			(project "ch32v003f4u6_pro_micro"
 				(path "/e855f530-df83-48fe-b2e1-d53a0d6dcc60"
 					(reference "#PWR034")
 					(unit 1)
@@ -6406,7 +6386,7 @@
 			(uuid "df45423e-f08c-4a6a-978b-68690ec46126")
 		)
 		(instances
-			(project "rp_pro_micro"
+			(project "ch32v003f4u6_pro_micro"
 				(path "/e855f530-df83-48fe-b2e1-d53a0d6dcc60"
 					(reference "R6")
 					(unit 1)
@@ -6485,7 +6465,7 @@
 			(uuid "8f887dcc-8e61-4702-b459-efffc9c58c55")
 		)
 		(instances
-			(project "rp_pro_micro"
+			(project "ch32v003f4u6_pro_micro"
 				(path "/e855f530-df83-48fe-b2e1-d53a0d6dcc60"
 					(reference "#PWR026")
 					(unit 1)
@@ -6563,7 +6543,7 @@
 			(uuid "157442a6-45f1-462c-af4d-964dbfb4081a")
 		)
 		(instances
-			(project "rp_pro_micro"
+			(project "ch32v003f4u6_pro_micro"
 				(path "/e855f530-df83-48fe-b2e1-d53a0d6dcc60"
 					(reference "#PWR015")
 					(unit 1)
@@ -6641,7 +6621,7 @@
 			(uuid "0893e177-3cb1-4536-b715-18adf6b7e59c")
 		)
 		(instances
-			(project "rp_pro_micro"
+			(project "ch32v003f4u6_pro_micro"
 				(path "/e855f530-df83-48fe-b2e1-d53a0d6dcc60"
 					(reference "#PWR06")
 					(unit 1)
@@ -6720,7 +6700,7 @@
 			(uuid "87b4e2e1-3d58-4306-a25e-8134deeb2bd5")
 		)
 		(instances
-			(project "rp_pro_micro"
+			(project "ch32v003f4u6_pro_micro"
 				(path "/e855f530-df83-48fe-b2e1-d53a0d6dcc60"
 					(reference "#PWR08")
 					(unit 1)
@@ -6802,7 +6782,7 @@
 			(uuid "523bdde3-8b31-4b25-a6d6-2ec24636ee9e")
 		)
 		(instances
-			(project "rp_pro_micro"
+			(project "ch32v003f4u6_pro_micro"
 				(path "/e855f530-df83-48fe-b2e1-d53a0d6dcc60"
 					(reference "R5")
 					(unit 1)
@@ -6912,7 +6892,7 @@
 			(uuid "edf0009e-ec42-47d1-b928-9996a61b54a2")
 		)
 		(instances
-			(project "rp_pro_micro"
+			(project "ch32v003f4u6_pro_micro"
 				(path "/e855f530-df83-48fe-b2e1-d53a0d6dcc60"
 					(reference "J2")
 					(unit 1)
@@ -6990,7 +6970,7 @@
 			(uuid "977971e9-bb16-482d-9aa2-c33a22a53d75")
 		)
 		(instances
-			(project "rp_pro_micro"
+			(project "ch32v003f4u6_pro_micro"
 				(path "/e855f530-df83-48fe-b2e1-d53a0d6dcc60"
 					(reference "#PWR020")
 					(unit 1)
@@ -7068,7 +7048,7 @@
 			(uuid "04aafd5a-9e7d-410a-bf4b-192106606424")
 		)
 		(instances
-			(project "rp_pro_micro"
+			(project "ch32v003f4u6_pro_micro"
 				(path "/e855f530-df83-48fe-b2e1-d53a0d6dcc60"
 					(reference "#PWR016")
 					(unit 1)
@@ -7147,7 +7127,7 @@
 			(uuid "478b6208-86b4-403e-b4b6-1773433daafa")
 		)
 		(instances
-			(project "rp_pro_micro"
+			(project "ch32v003f4u6_pro_micro"
 				(path "/e855f530-df83-48fe-b2e1-d53a0d6dcc60"
 					(reference "TP2")
 					(unit 1)
@@ -7189,7 +7169,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "footprints:LED_LTST-C191KRKT_LTO"
+		(property "Footprint" "footprints_ltst_c191krkt:LED_LTST-C191KRKT_LTO"
 			(at 175.26 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -7231,7 +7211,7 @@
 			(uuid "12a295b5-7940-4706-a1f5-48185f7ae713")
 		)
 		(instances
-			(project "rp_pro_micro"
+			(project "ch32v003f4u6_pro_micro"
 				(path "/e855f530-df83-48fe-b2e1-d53a0d6dcc60"
 					(reference "LED1")
 					(unit 1)
@@ -7310,7 +7290,7 @@
 			(uuid "7ac1f714-1dbd-452b-9466-1b07c7caea95")
 		)
 		(instances
-			(project "rp_pro_micro"
+			(project "ch32v003f4u6_pro_micro"
 				(path "/e855f530-df83-48fe-b2e1-d53a0d6dcc60"
 					(reference "#PWR09")
 					(unit 1)
@@ -7392,7 +7372,7 @@
 			(uuid "847acddd-0c6d-46fb-acbb-1dbda374e83d")
 		)
 		(instances
-			(project "rp_pro_micro"
+			(project "ch32v003f4u6_pro_micro"
 				(path "/e855f530-df83-48fe-b2e1-d53a0d6dcc60"
 					(reference "JP2")
 					(unit 1)
@@ -7470,7 +7450,7 @@
 			(uuid "1bb6874c-c8db-41cd-a6da-f4639cdeb238")
 		)
 		(instances
-			(project "rp_pro_micro"
+			(project "ch32v003f4u6_pro_micro"
 				(path "/e855f530-df83-48fe-b2e1-d53a0d6dcc60"
 					(reference "#PWR03")
 					(unit 1)
@@ -7548,7 +7528,7 @@
 			(uuid "84a65ad2-07c9-41b7-93a9-f9735cfe6657")
 		)
 		(instances
-			(project "rp_pro_micro"
+			(project "ch32v003f4u6_pro_micro"
 				(path "/e855f530-df83-48fe-b2e1-d53a0d6dcc60"
 					(reference "#PWR019")
 					(unit 1)
@@ -7636,7 +7616,7 @@
 			(uuid "cdd09dc7-bae3-4260-af2a-9adae4623cbd")
 		)
 		(instances
-			(project "rp_pro_micro"
+			(project "ch32v003f4u6_pro_micro"
 				(path "/e855f530-df83-48fe-b2e1-d53a0d6dcc60"
 					(reference "RESET1")
 					(unit 1)
@@ -7747,7 +7727,7 @@
 			(uuid "8b8e491b-f603-486d-ae35-6d9a5d80bc2f")
 		)
 		(instances
-			(project "rp_pro_micro"
+			(project "ch32v003f4u6_pro_micro"
 				(path "/e855f530-df83-48fe-b2e1-d53a0d6dcc60"
 					(reference "U1")
 					(unit 1)
@@ -7825,7 +7805,7 @@
 			(uuid "71b5a640-a877-4afb-b4cc-9b3deaeafc9e")
 		)
 		(instances
-			(project "rp_pro_micro"
+			(project "ch32v003f4u6_pro_micro"
 				(path "/e855f530-df83-48fe-b2e1-d53a0d6dcc60"
 					(reference "#PWR022")
 					(unit 1)
@@ -7904,7 +7884,7 @@
 			(uuid "b04ff84b-86ee-4a4b-a727-b9c3ae031948")
 		)
 		(instances
-			(project "rp_pro_micro"
+			(project "ch32v003f4u6_pro_micro"
 				(path "/e855f530-df83-48fe-b2e1-d53a0d6dcc60"
 					(reference "#PWR028")
 					(unit 1)
@@ -7946,7 +7926,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "footprints:LED_LTST-C191KRKT_LTO"
+		(property "Footprint" "footprints_ltst_c191kgkt:LED_LTST-C191KGKT_LTO"
 			(at 143.51 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -7988,7 +7968,7 @@
 			(uuid "d534b6e6-0228-4af6-afd0-8625e8c44e1a")
 		)
 		(instances
-			(project "rp_pro_micro"
+			(project "ch32v003f4u6_pro_micro"
 				(path "/e855f530-df83-48fe-b2e1-d53a0d6dcc60"
 					(reference "POWER1")
 					(unit 1)
@@ -8068,7 +8048,7 @@
 			(uuid "946e1c2e-e8bc-457b-8996-938e879f7491")
 		)
 		(instances
-			(project "rp_pro_micro"
+			(project "ch32v003f4u6_pro_micro"
 				(path "/e855f530-df83-48fe-b2e1-d53a0d6dcc60"
 					(reference "R3")
 					(unit 1)
@@ -8180,7 +8160,7 @@
 			(uuid "91b16564-c485-4c6e-a8c9-e0d863460a86")
 		)
 		(instances
-			(project "rp_pro_micro"
+			(project "ch32v003f4u6_pro_micro"
 				(path "/e855f530-df83-48fe-b2e1-d53a0d6dcc60"
 					(reference "J1")
 					(unit 1)
@@ -8262,7 +8242,7 @@
 			(uuid "b2edbfef-3cd0-43c2-8c57-d25c1ed77594")
 		)
 		(instances
-			(project "rp_pro_micro"
+			(project "ch32v003f4u6_pro_micro"
 				(path "/e855f530-df83-48fe-b2e1-d53a0d6dcc60"
 					(reference "C2")
 					(unit 1)
@@ -8340,7 +8320,7 @@
 			(uuid "d0dd7b1d-be1c-45bf-ba46-6ad92127a94f")
 		)
 		(instances
-			(project "rp_pro_micro"
+			(project "ch32v003f4u6_pro_micro"
 				(path "/e855f530-df83-48fe-b2e1-d53a0d6dcc60"
 					(reference "#PWR024")
 					(unit 1)
@@ -8418,7 +8398,7 @@
 			(uuid "b4e63553-9336-4901-a726-d5e2cc8d97d9")
 		)
 		(instances
-			(project "rp_pro_micro"
+			(project "ch32v003f4u6_pro_micro"
 				(path "/e855f530-df83-48fe-b2e1-d53a0d6dcc60"
 					(reference "#PWR014")
 					(unit 1)
@@ -8460,7 +8440,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "footprints:LED_LTST-C191KRKT_LTO"
+		(property "Footprint" "footprints_ltst_c191krkt:LED_LTST-C191KRKT_LTO"
 			(at 205.74 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -8502,7 +8482,7 @@
 			(uuid "720f335e-5212-4e14-8220-202b46de8c56")
 		)
 		(instances
-			(project "rp_pro_micro"
+			(project "ch32v003f4u6_pro_micro"
 				(path "/e855f530-df83-48fe-b2e1-d53a0d6dcc60"
 					(reference "LED2")
 					(unit 1)
@@ -8584,7 +8564,7 @@
 			(uuid "926f90a9-0961-4107-a838-d0411a071898")
 		)
 		(instances
-			(project "rp_pro_micro"
+			(project "ch32v003f4u6_pro_micro"
 				(path "/e855f530-df83-48fe-b2e1-d53a0d6dcc60"
 					(reference "C1")
 					(unit 1)
@@ -8663,7 +8643,7 @@
 			(uuid "739cede6-e097-4bcf-9abf-59ceaca03638")
 		)
 		(instances
-			(project "rp_pro_micro"
+			(project "ch32v003f4u6_pro_micro"
 				(path "/e855f530-df83-48fe-b2e1-d53a0d6dcc60"
 					(reference "#PWR027")
 					(unit 1)
@@ -8773,7 +8753,7 @@
 			(uuid "53467003-f83f-4d1e-87a1-7c2f639c28ac")
 		)
 		(instances
-			(project "rp_pro_micro"
+			(project "ch32v003f4u6_pro_micro"
 				(path "/e855f530-df83-48fe-b2e1-d53a0d6dcc60"
 					(reference "J3")
 					(unit 1)
@@ -8912,7 +8892,7 @@
 			(uuid "422a0e6f-e21d-4d13-bb95-bdc50db10d56")
 		)
 		(instances
-			(project "rp_pro_micro"
+			(project "ch32v003f4u6_pro_micro"
 				(path "/e855f530-df83-48fe-b2e1-d53a0d6dcc60"
 					(reference "U3")
 					(unit 1)
@@ -8990,7 +8970,7 @@
 			(uuid "d7ded0e7-8de4-4c7b-87c9-263099d47439")
 		)
 		(instances
-			(project "rp_pro_micro"
+			(project "ch32v003f4u6_pro_micro"
 				(path "/e855f530-df83-48fe-b2e1-d53a0d6dcc60"
 					(reference "#PWR017")
 					(unit 1)
@@ -9072,7 +9052,7 @@
 			(uuid "269addbb-4d29-4e48-9a61-f8c33da14d21")
 		)
 		(instances
-			(project "rp_pro_micro"
+			(project "ch32v003f4u6_pro_micro"
 				(path "/e855f530-df83-48fe-b2e1-d53a0d6dcc60"
 					(reference "R7")
 					(unit 1)
@@ -9150,7 +9130,7 @@
 			(uuid "6f2651ec-b6e4-426d-8604-d13fd275f873")
 		)
 		(instances
-			(project "rp_pro_micro"
+			(project "ch32v003f4u6_pro_micro"
 				(path "/e855f530-df83-48fe-b2e1-d53a0d6dcc60"
 					(reference "#PWR04")
 					(unit 1)
@@ -9229,7 +9209,7 @@
 			(uuid "171a6cbe-e132-42fc-b55c-52b8bd74690d")
 		)
 		(instances
-			(project "rp_pro_micro"
+			(project "ch32v003f4u6_pro_micro"
 				(path "/e855f530-df83-48fe-b2e1-d53a0d6dcc60"
 					(reference "#PWR010")
 					(unit 1)
@@ -9307,7 +9287,7 @@
 			(uuid "146e41bb-bad3-41b2-897a-0798e933eea2")
 		)
 		(instances
-			(project "rp_pro_micro"
+			(project "ch32v003f4u6_pro_micro"
 				(path "/e855f530-df83-48fe-b2e1-d53a0d6dcc60"
 					(reference "#PWR02")
 					(unit 1)
@@ -9387,7 +9367,7 @@
 			(uuid "02f638bb-7d80-4f78-98b9-cd7c2f36a166")
 		)
 		(instances
-			(project "rp_pro_micro"
+			(project "ch32v003f4u6_pro_micro"
 				(path "/e855f530-df83-48fe-b2e1-d53a0d6dcc60"
 					(reference "R4")
 					(unit 1)
@@ -9469,7 +9449,7 @@
 			(uuid "794d6f5b-2dd0-4d73-a7f7-571b31a33a65")
 		)
 		(instances
-			(project "rp_pro_micro"
+			(project "ch32v003f4u6_pro_micro"
 				(path "/e855f530-df83-48fe-b2e1-d53a0d6dcc60"
 					(reference "JP3")
 					(unit 1)
@@ -9549,7 +9529,7 @@
 			(uuid "d22042b2-580c-4900-a210-a3d9a51c1485")
 		)
 		(instances
-			(project "rp_pro_micro"
+			(project "ch32v003f4u6_pro_micro"
 				(path "/e855f530-df83-48fe-b2e1-d53a0d6dcc60"
 					(reference "R2")
 					(unit 1)
@@ -9631,7 +9611,7 @@
 			(uuid "5c523817-3702-4f26-921c-b95ec6c12471")
 		)
 		(instances
-			(project "rp_pro_micro"
+			(project "ch32v003f4u6_pro_micro"
 				(path "/e855f530-df83-48fe-b2e1-d53a0d6dcc60"
 					(reference "R8")
 					(unit 1)
@@ -9709,7 +9689,7 @@
 			(uuid "e26b2593-e934-4708-b2a1-05ecbd618c1a")
 		)
 		(instances
-			(project "rp_pro_micro"
+			(project "ch32v003f4u6_pro_micro"
 				(path "/e855f530-df83-48fe-b2e1-d53a0d6dcc60"
 					(reference "#PWR035")
 					(unit 1)
@@ -9788,7 +9768,7 @@
 			(uuid "8be82f45-ce9d-4dc4-b35a-cc71d5a0bd84")
 		)
 		(instances
-			(project "rp_pro_micro"
+			(project "ch32v003f4u6_pro_micro"
 				(path "/e855f530-df83-48fe-b2e1-d53a0d6dcc60"
 					(reference "#PWR011")
 					(unit 1)
@@ -9866,7 +9846,7 @@
 			(uuid "4b7acfa8-01b7-442b-8f30-a78bcd13c74a")
 		)
 		(instances
-			(project "rp_pro_micro"
+			(project "ch32v003f4u6_pro_micro"
 				(path "/e855f530-df83-48fe-b2e1-d53a0d6dcc60"
 					(reference "#PWR05")
 					(unit 1)
@@ -9944,7 +9924,7 @@
 			(uuid "db2a4863-86e6-4b5c-8003-950ecd59d1f4")
 		)
 		(instances
-			(project "rp_pro_micro"
+			(project "ch32v003f4u6_pro_micro"
 				(path "/e855f530-df83-48fe-b2e1-d53a0d6dcc60"
 					(reference "#PWR01")
 					(unit 1)
@@ -10023,7 +10003,7 @@
 			(uuid "a6b961e0-0c5a-45a2-bcd9-64c53e86d86e")
 		)
 		(instances
-			(project "rp_pro_micro"
+			(project "ch32v003f4u6_pro_micro"
 				(path "/e855f530-df83-48fe-b2e1-d53a0d6dcc60"
 					(reference "TP1")
 					(unit 1)
@@ -10101,7 +10081,7 @@
 			(uuid "8e4b0ad4-6fb0-410d-9797-e8586b5159fb")
 		)
 		(instances
-			(project "rp_pro_micro"
+			(project "ch32v003f4u6_pro_micro"
 				(path "/e855f530-df83-48fe-b2e1-d53a0d6dcc60"
 					(reference "#PWR025")
 					(unit 1)
@@ -10179,7 +10159,7 @@
 			(uuid "0df63890-4ca9-41aa-8b24-1c6eea38b2f1")
 		)
 		(instances
-			(project "rp_pro_micro"
+			(project "ch32v003f4u6_pro_micro"
 				(path "/e855f530-df83-48fe-b2e1-d53a0d6dcc60"
 					(reference "#PWR013")
 					(unit 1)
@@ -10257,7 +10237,7 @@
 			(uuid "a2f7b6e2-6c51-4af4-b393-1c8e17480f9d")
 		)
 		(instances
-			(project "rp_pro_micro"
+			(project "ch32v003f4u6_pro_micro"
 				(path "/e855f530-df83-48fe-b2e1-d53a0d6dcc60"
 					(reference "#PWR07")
 					(unit 1)
@@ -10335,7 +10315,7 @@
 			(uuid "56436d69-f02d-405d-a80d-1bb03a74e5e1")
 		)
 		(instances
-			(project "rp_pro_micro"
+			(project "ch32v003f4u6_pro_micro"
 				(path "/e855f530-df83-48fe-b2e1-d53a0d6dcc60"
 					(reference "#PWR023")
 					(unit 1)
@@ -10414,7 +10394,7 @@
 			(uuid "c033a6c4-ff43-4985-aba3-8808dc4f153c")
 		)
 		(instances
-			(project "rp_pro_micro"
+			(project "ch32v003f4u6_pro_micro"
 				(path "/e855f530-df83-48fe-b2e1-d53a0d6dcc60"
 					(reference "TP3")
 					(unit 1)
@@ -10494,7 +10474,7 @@
 			(uuid "b7185689-d929-49b6-91a9-cc975292eed3")
 		)
 		(instances
-			(project "rp_pro_micro"
+			(project "ch32v003f4u6_pro_micro"
 				(path "/e855f530-df83-48fe-b2e1-d53a0d6dcc60"
 					(reference "R1")
 					(unit 1)

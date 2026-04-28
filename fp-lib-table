@@ -1,0 +1,8 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "AP2112K_3_3TRG1")(type "KiCad")(uri "${KIPRJMOD}/libraries/AP2112K_3_3TRG1")(options "")(descr "AP2112K-3.3 LDO footprint"))
+  (lib (name "footprints_dx07s016")(type "KiCad")(uri "${KIPRJMOD}/libraries/DX07S016JA3R1500/KiCADv6/footprints.pretty")(options "")(descr "USB-C receptacle DX07S016JA3R1500"))
+  (lib (name "footprints_r_668127")(type "KiCad")(uri "${KIPRJMOD}/libraries/R_668127/KiCADv6/footprints.pretty")(options "")(descr "JST R-668127 connector footprint"))
+  (lib (name "footprints_ltst_c191kgkt")(type "KiCad")(uri "${KIPRJMOD}/libraries/LTST_C191KGKT/KiCADv6/footprints.pretty")(options "")(descr "LED LTST-C191KGKT (green) footprint"))
+  (lib (name "footprints_ltst_c191krkt")(type "KiCad")(uri "${KIPRJMOD}/libraries/LTST_C191KRKT/KiCADv6/footprints.pretty")(options "")(descr "LED LTST-C191KRKT (red) footprint"))
+)

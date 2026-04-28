@@ -1,0 +1,8 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "2026-03-18_21-53-58")(type "KiCad")(uri "${KIPRJMOD}/libraries/DX07S016JA3R1500/KiCADv6/2026-03-18_21-53-58.kicad_sym")(options "")(descr "USB-C receptacle DX07S016JA3R1500"))
+  (lib (name "2026-03-18_21-59-29")(type "KiCad")(uri "${KIPRJMOD}/libraries/LTST_C191KGKT/KiCADv6/2026-03-18_21-59-29.kicad_sym")(options "")(descr "Green LED LTST-C191KGKT"))
+  (lib (name "2026-03-18_22-00-13")(type "KiCad")(uri "${KIPRJMOD}/libraries/LTST_C191KRKT/KiCADv6/2026-03-18_22-00-13.kicad_sym")(options "")(descr "Red LED LTST-C191KRKT"))
+  (lib (name "2026-03-19_03-11-49")(type "KiCad")(uri "${KIPRJMOD}/libraries/R_668127/KiCADv6/2026-03-19_03-11-49.kicad_sym")(options "")(descr "JST R-668127 connector"))
+  (lib (name "AP2112K-3.3TRG1")(type "KiCad")(uri "${KIPRJMOD}/libraries/AP2112K_3_3TRG1/AP2112K-3.3TRG1.kicad_sym")(options "")(descr "AP2112K-3.3 LDO regulator"))
+)

@@ -506,7 +506,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "rp_pro_micro.kicad_pro",
+    "filename": "ch32v003f4u6_pro_micro.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -543,7 +543,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "../../sync/Pikkolo/Boards/rp_pro_micro/",
+      "plot": "../../sync/Pikkolo/Boards/ch32v003f4u6_pro_micro/",
       "pos_files": "",
       "specctra_dsn": "",
       "step": "",
@@ -673,8 +673,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "rp_pro_micro.kicad_sch",
-        "name": "rp_pro_micro",
+        "filename": "ch32v003f4u6_pro_micro.kicad_sch",
+        "name": "ch32v003f4u6_pro_micro",
         "uuid": "e855f530-df83-48fe-b2e1-d53a0d6dcc60"
       }
     ],
@@ -684,7 +684,7 @@
   "sheets": [
     [
       "e855f530-df83-48fe-b2e1-d53a0d6dcc60",
-      "rp_pro_micro"
+      "ch32v003f4u6_pro_micro"
     ]
   ],
   "text_variables": {},
